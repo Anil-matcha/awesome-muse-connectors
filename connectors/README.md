@@ -67,6 +67,7 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [deepseek](./deepseek/SKILL.md) | Chat with DeepSeek |
 | [descript](./descript/SKILL.md) | Work with Descript |
 | [devto](./devto/SKILL.md) | Read and write dev.to: own profile, own articles (published, drafts, all), public articles by username, create and update articles with a safe draft default. |
+| [dexpaprika](./dexpaprika/SKILL.md) | Onchain DEX data for 35 blockchains: token prices by contract address, pools, OHLCV candles and indicators. Read-only, no API key. |
 | [digitalocean](./digitalocean/SKILL.md) | List your DigitalOcean droplets and domains. Read-only. |
 | [discord](./discord/SKILL.md) | Read servers and channels, catch up on mentions and activity, send messages and bot DMs. |
 | [docusign](./docusign/SKILL.md) | Draft and send signature envelopes (demo environment by default), check envelope status, and download signed documents. |
