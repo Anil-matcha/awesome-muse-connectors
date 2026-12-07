@@ -33,6 +33,7 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [airtable](./airtable/SKILL.md) | List Airtable bases, read table records, and add records. |
 | [alphavantage](./alphavantage/SKILL.md) | Stock quotes and daily price history. Read-only. |
 | [amadeus](./amadeus/SKILL.md) | Search travel with Amadeus: flight offers and prices, airport autocomplete, hotel offers, cheapest dates. |
+| [amazon](./amazon/SKILL.md) | Amazon through your own PC: Wake-on-LAN wakes the PC, its Muse gadget drives Chrome there, and amazon.com is only opened on the PC. Product and price checks, orders, Kindle library, sign-in, and checkout. |
 | [anthropic](./anthropic/SKILL.md) | Check your Anthropic API access and list available Claude models. Read-only. |
 | [apollo](./apollo/SKILL.md) | Search B2B contacts and enrich people and companies. |
 | [aqara](./aqara/SKILL.md) | Read device attributes and send control commands to Aqara devices through the Aqara Open Cloud API: plugs and wall switches, lights (brightness, color temperature), air conditioners, supported locks, curtain motors, and saved scenes, organized by homes and rooms. Use it when the user asks about or wants to change anything in their Aqara setup. Zigbee devices need an Aqara hub online. Commands drive real physical hardware, so writes are confirmation-gated (see Operating Rules). |
@@ -102,7 +103,6 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [huggingface](./huggingface/SKILL.md) | Verify your Hugging Face account and search the model hub. Read-only. |
 | [hume-ai](./hume-ai/SKILL.md) | Synthesize speech with Hume |
 | [ideogram](./ideogram/SKILL.md) | Ideogram text-to-image generation with the strongest text rendering in the catalog: generate, edit, remix, upscale, describe, balance. |
-| [isthereanydeal](./isthereanydeal/SKILL.md) | PC game prices and deals across 30+ stores (Steam, GOG, Epic, Humble): search, current prices, historical lows, price history, bundles, and giveaways through the IsThereAnyDeal API. Read-only. |
 | [keenable](./keenable/SKILL.md) | Web search with ranked sources and snippets, plus page fetch as markdown. Read-only; works without an API key. |
 | [kit](./kit/SKILL.md) | Read and write Kit (ConvertKit): list subscribers, broadcasts, sequences, tags; draft broadcasts. |
 | [kling](./kling/SKILL.md) | Kling AI video generation with client-side JWT auth: text-to-video, image-to-video, status polling, clip extend, lip-sync. |
