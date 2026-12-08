@@ -161,6 +161,7 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [resend](./resend/SKILL.md) | Send email through Resend and check delivery status. Every send is confirmed with you first. |
 | [restream](./restream/SKILL.md) | Manage Restream multistreaming: read your profile, list streaming destinations (channels), toggle destinations or edit channel metadata, and retrieve your stream key. Use when the user wants to control where a livestream goes without opening the Restream dashboard. |
 | [runway](./runway/SKILL.md) | Runway developer API: text-to-video, image-to-video, task polling, video upscale, lip-sync. |
+| [sendforme](./sendforme/SKILL.md) | Mail real paper letters: preview the exact proof for free, then print and mail by USPS First-Class or Certified Mail and track delivery. Paid per letter ($2.49 First-Class, $10.99 Certified); previews and guides are free. |
 | [sendgrid](./sendgrid/SKILL.md) | Send email, check stats and profile. |
 | [sentry](./sentry/SKILL.md) | List organizations and projects, triage unresolved issues from the last 24h, and resolve/archive/assign issues. |
 | [shippo](./shippo/SKILL.md) | Ship through many carriers (USPS, UPS, FedEx, DHL and others) with one API: get rates for a shipment; buy a printable postage label; track a parcel; refund unused labels. Reach for this when the user needs to price or purchase shipping for a package. |
