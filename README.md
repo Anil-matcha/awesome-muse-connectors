@@ -83,7 +83,7 @@ Connector access is not guaranteed just because a browser can reach a service. F
 | [Connector catalog](connectors/README.md) | Meta-named integrations and community connector skills |
 | [Agent workflow templates](#agent-workflow-templates) | Existing prompts for using Muse and integrations safely |
 | [Choose a template](#choose-the-right-template) | Quick guide by job-to-be-done |
-| [Template catalog](#template-catalog) | The 13 supporting briefs and approval levels |
+| [Template catalog](#template-catalog) | Supporting briefs and approval levels |
 | [Permission model](#permission-model) | How to stage access safely |
 | [Safety defaults](#safety-defaults) | Boundaries for sensitive and irreversible actions |
 | [Official context and sources](#official-context-and-sources) | Muse product behavior and availability sources |
@@ -97,7 +97,7 @@ Connector access is not guaranteed just because a browser can reach a service. F
 | Communication and operations | [Inbox Triage](templates/inbox-triage.md) · [Customer Ops Triage](templates/customer-ops-triage.md) |
 | Travel and money | [Travel Planner](templates/travel-planner.md) · [Subscription Auditor](templates/subscription-auditor.md) |
 | Creative and files | [Content Studio](templates/content-studio.md) · [Document Librarian](templates/document-librarian.md) |
-| Engineering and safety | [GitHub Release Manager](templates/github-release-manager.md) · [Permission Auditor](templates/permission-auditor.md) |
+| Engineering and safety | [GitHub Release Manager](templates/github-release-manager.md) · [Permission Auditor](templates/permission-auditor.md) · [Workflow Dry Run](templates/workflow-dry-run.md) |
 
 ## Choose the right template
 
@@ -132,6 +132,7 @@ The table below is the quick scan. Each linked file contains the full prompt and
 | [Document Librarian](templates/document-librarian.md) | File inventory and organization | Local files, drive, notes | Suggest changes; approve every write batch |
 | [GitHub Release Manager](templates/github-release-manager.md) | Release readiness and notes | GitHub, CI, issue tracker | Read-only first; approve repository writes |
 | [Permission Auditor](templates/permission-auditor.md) | Least-privilege reviews | Connection metadata, settings | Inspect only; approve revocation |
+| [Workflow Dry Run](templates/workflow-dry-run.md) | Checking duplicate and missing data rules before using a connector | Fictional signup rows pasted in chat | Report in chat only; no app access or writes |
 
 ### Approval levels
 
