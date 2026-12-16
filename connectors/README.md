@@ -88,6 +88,7 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [getyoutubetranscript](./getyoutubetranscript/SKILL.md) | YouTube transcripts in any caption language, plus video search, channel and playlist listings. Read-only. |
 | [github](./github/SKILL.md) | View your profile, list repos, list open issues, and create issues. |
 | [gitlab](./gitlab/SKILL.md) | Your GitLab user, projects, open merge requests, and issue creation. |
+| [google-authenticator](./google-authenticator/SKILL.md) | Google Authenticator through a docked Android device over adb: status checks and one named account's current code for a waiting sign-in, typed into the focused PC window so it never passes through chat or a log. No API exists; the signed-in app is the connector. |
 | [google-maps](./google-maps/SKILL.md) | Routes with traffic, travel times, and geocoding — with quota caps that keep it inside the free tier. |
 | [google-nest](./google-nest/SKILL.md) | Read traits and execute commands on Google Nest devices through the Smart Device Management (SDM) API: thermostats (mode, setpoints, ambient readings), cameras and doorbells (events, live-stream generation). Use it when the user asks about their Nest thermostat, wants to change heating/cooling, or wants camera/doorbell state. Thermostat commands start or stop real HVAC, so they are confirmation-gated (see Operating Rules). |
 | [google-pollen](./google-pollen/SKILL.md) | 5-day pollen forecast (tree, grass, weed + species detail) for any lat/lng. |
@@ -102,7 +103,6 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [huggingface](./huggingface/SKILL.md) | Verify your Hugging Face account and search the model hub. Read-only. |
 | [hume-ai](./hume-ai/SKILL.md) | Synthesize speech with Hume |
 | [ideogram](./ideogram/SKILL.md) | Ideogram text-to-image generation with the strongest text rendering in the catalog: generate, edit, remix, upscale, describe, balance. |
-| [isthereanydeal](./isthereanydeal/SKILL.md) | PC game prices and deals across 30+ stores (Steam, GOG, Epic, Humble): search, current prices, historical lows, price history, bundles, and giveaways through the IsThereAnyDeal API. Read-only. |
 | [keenable](./keenable/SKILL.md) | Web search with ranked sources and snippets, plus page fetch as markdown. Read-only; works without an API key. |
 | [kit](./kit/SKILL.md) | Read and write Kit (ConvertKit): list subscribers, broadcasts, sequences, tags; draft broadcasts. |
 | [kling](./kling/SKILL.md) | Kling AI video generation with client-side JWT auth: text-to-video, image-to-video, status polling, clip extend, lip-sync. |
