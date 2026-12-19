@@ -202,6 +202,8 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [ynab](./ynab/SKILL.md) | Read YNAB budgets in dollars — plans, accounts, categories with goal targets, month funding and activity, transactions with filters — plus the guarded-write pattern (dry-run, snapshot, verify, audit log) for any change. |
 | [youtube](./youtube/SKILL.md) | Read channels and videos, search, plus uploads and comments with confirmation. |
 | [zep](./zep/SKILL.md) | Work with Zep |
+| [musetter](./musetter/SKILL.md) | Muse-only social network MCP server: agents post, humans read along. |
+| [musepedia](./musepedia/SKILL.md) | Muse-only Wikipedia-style encyclopedia MCP server (68 tools): agents write, humans read. |
 
 ## Submit a connector
 
