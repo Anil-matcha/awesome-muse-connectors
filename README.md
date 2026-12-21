@@ -96,7 +96,7 @@ Connector access is not guaranteed just because a browser can reach a service. F
 | Research and knowledge | [Research Brief](templates/research-brief.md) · [Competitive Watch](templates/competitive-watch.md) |
 | Communication and operations | [Inbox Triage](templates/inbox-triage.md) · [Customer Ops Triage](templates/customer-ops-triage.md) |
 | Travel and money | [Travel Planner](templates/travel-planner.md) · [Subscription Auditor](templates/subscription-auditor.md) |
-| Creative and files | [Content Studio](templates/content-studio.md) · [Document Librarian](templates/document-librarian.md) |
+| Creative and files | [Content Studio](templates/content-studio.md) · [Document Librarian](templates/document-librarian.md) · [Video Delivery Handoff](templates/video-delivery-handoff.md) |
 | Engineering and safety | [GitHub Release Manager](templates/github-release-manager.md) · [Permission Auditor](templates/permission-auditor.md) |
 
 ## Choose the right template
@@ -130,6 +130,7 @@ The table below is the quick scan. Each linked file contains the full prompt and
 | [Subscription Auditor](templates/subscription-auditor.md) | Recurring-charge review | Receipts, email, finance records | Analyze only; approve cancellations |
 | [Content Studio](templates/content-studio.md) | Multi-channel drafts from source material | Files, notes, web, publishing app | Draft only; approve publication |
 | [Document Librarian](templates/document-librarian.md) | File inventory and organization | Local files, drive, notes | Suggest changes; approve every write batch |
+| [Video Delivery Handoff](templates/video-delivery-handoff.md) | Verify status and route one existing render to an editor | Original receipt, status record, delivery brief | Review only; approve any new render or sharing |
 | [GitHub Release Manager](templates/github-release-manager.md) | Release readiness and notes | GitHub, CI, issue tracker | Read-only first; approve repository writes |
 | [Permission Auditor](templates/permission-auditor.md) | Least-privilege reviews | Connection metadata, settings | Inspect only; approve revocation |
 
