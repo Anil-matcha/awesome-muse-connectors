@@ -195,6 +195,7 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [vapi](./vapi/SKILL.md) | Manage voice AI assistants, phone numbers, and calls. Outbound calls need exact-match confirmation; test numbers by default. |
 | [veed](./veed/SKILL.md) | Remove backgrounds from video with VEED |
 | [vercel](./vercel/SKILL.md) | See your Vercel account, projects, and recent deployments. |
+| [wa2agent](./wa2agent/SKILL.md) | Free, encrypted WhatsApp access for your AI agent. Muse reads new messages from the WhatsApp chats and groups you pick, with the text kept encrypted. Add https://wa2agent.link/mcp as a custom connector; no API key. |
 | [webflow](./webflow/SKILL.md) | Work with the Webflow Data API v2: list sites, inspect site details, browse CMS collections and items, create/update/delete CMS items, and publish a site. Uses a per-site token from Site Settings. |
 | [wise](./wise/SKILL.md) | View Wise profiles and multi-currency balances. Read-only by design. |
 | [x](./x/SKILL.md) | Post, search, like, DM. Note: no usable free read tier. |
