@@ -14,7 +14,7 @@
 
 > A community-maintained catalog of integrations and connector skills for Meta Muse.
 
-This repository includes Meta-named integrations and 150 community connector skills copied from an MIT-licensed project. The copied skills retain their source license and are listed in the [connector catalog](connectors/README.md). Community skills are distinct from Meta's built-in connectors. Review their permissions and maturity status before use; availability and provider APIs can change.
+This repository lists integrations named by Meta alongside community contributions, including 150 connector skills copied from an MIT-licensed project. The copied skills retain their source license and are listed in the [connector catalog](connectors/README.md). Community skills are distinct from Meta's built-in connectors. Review their permissions and maturity status before use; availability and provider APIs can change.
 
 This is an independent community collection. It is not affiliated with, endorsed by, or operated by Meta.
 
@@ -23,7 +23,7 @@ This is an independent community collection. It is not affiliated with, endorsed
 - [Awesome Jev by TypeSafe](https://github.com/Anil-matcha/awesome-jev-by-typesafe) — typed, confidence-aware decision workflows.
 - [Awesome Grok Bot](https://github.com/Anil-matcha/awesome-grok-bot) — copy-paste bot briefs for persistent AI teammates.
 - [Awesome GPT-6 Astra](https://github.com/Anil-matcha/awesome-gpt-6-astra) — evidence-backed model use cases, prompts, and evaluations.
-- [Awesome Dots Connectors](https://github.com/Anil-matcha/awesome-dots-connectors) — the companion catalog mirroring this repository’s 150 community connector entries for OpenAI Dots; Dots compatibility is not yet verified.
+- [Awesome Dots Connectors](https://github.com/Anil-matcha/awesome-dots-connectors) — the companion catalog mirroring the original 150 community connector entries for OpenAI Dots; Dots compatibility is not yet verified.
 - [Open Grok Bot](https://github.com/Anil-matcha/open-grok-bot) — local-first bot-persona workspace with approvals and audit trails.
 - [Awesome OpenClaw](https://github.com/Anil-matcha/awesome-openclaw) — self-hosted agent resources, skills, and integrations.
 - [Awesome Hermes Agent](https://github.com/Anil-matcha/awesome-hermes-agent) — agent workflows and creator-focused automation resources.
@@ -32,13 +32,13 @@ This is an independent community collection. It is not affiliated with, endorsed
 
 ## Connector catalog
 
-Browse [150 copied connector skills](connectors/README.md) with descriptions, authentication notes, allowed hosts, operating rules, and maturity status. The built-in connectors named by Meta are also summarized there with source links.
+Browse the [community connector catalog](connectors/README.md) with descriptions, authentication notes, allowed hosts, operating rules, and maturity status. The built-in connectors named by Meta are also summarized there with source links.
 
 Pull requests are welcome. Add a connector with a source-backed capability description, credential and host boundaries, explicit write approvals, a tested file manifest, and an honest maturity label. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Agent workflow templates
 
-The original 12 workflow templates remain under [`templates/`](templates/) as supporting examples for using Muse and its connectors.
+The [workflow templates](templates/) show how to use Muse and its connectors for specific tasks.
 
 ### What makes a good Muse bot
 
@@ -83,7 +83,7 @@ Connector access is not guaranteed just because a browser can reach a service. F
 | [Connector catalog](connectors/README.md) | Meta-named integrations and community connector skills |
 | [Agent workflow templates](#agent-workflow-templates) | Existing prompts for using Muse and integrations safely |
 | [Choose a template](#choose-the-right-template) | Quick guide by job-to-be-done |
-| [Template catalog](#template-catalog) | The 13 supporting briefs and approval levels |
+| [Template catalog](#template-catalog) | Supporting briefs and approval levels |
 | [Permission model](#permission-model) | How to stage access safely |
 | [Safety defaults](#safety-defaults) | Boundaries for sensitive and irreversible actions |
 | [Official context and sources](#official-context-and-sources) | Muse product behavior and availability sources |
@@ -367,7 +367,7 @@ Yes, if it is a public connector, integration, evaluation, guide, or reproducibl
 - Add source-backed connectors through pull requests, with permissions and write actions made explicit.
 - Track Meta's built-in integrations separately from community skills.
 - Add reproducible, redacted live-test notes where contributors can verify behavior safely.
-- Keep the 12 workflow templates as a secondary collection and update them when connector behavior changes.
+- Update workflow templates when connector behavior changes.
 
 ## Contributing
 

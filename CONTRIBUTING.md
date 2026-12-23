@@ -74,6 +74,10 @@ Keep prompts specific. A good template tells Muse what to gather, what to produc
 - [ ] Sources and attribution are present.
 - [ ] The README link works.
 
+## Check the indexes
+
+Run `python3 scripts/check_catalog.py` from the repository root to check that each connector and workflow template appears once in each relevant index. This offline check reads Markdown files and uses only the Python standard library.
+
 ## Reporting problems
 
 Open an issue with the template name, the expected behavior, the observed behavior, and a redacted example. Never include credentials, private messages, or personal customer data.

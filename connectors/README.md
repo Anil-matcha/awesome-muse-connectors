@@ -1,6 +1,6 @@
 # Muse connector catalog
 
-This catalog contains 150 community connector skills copied from the MIT-licensed `muse-connectors` project at commit `6e31fd44a71f9f28377a1460e64cd7483c3cce22` on September 24, 2026. The source copyright and license are retained in [`LICENSE`](LICENSE). These skills are community-built and are not Meta-maintained or Meta-verified. Read each skill, especially its `Auth`, `Operating Rules`, `Files`, and `Maturity` sections, before installation.
+This catalog started with 150 community connector skills copied from the MIT-licensed `muse-connectors` project at commit `6e31fd44a71f9f28377a1460e64cd7483c3cce22` on September 24, 2026. The source copyright and license are retained in [`LICENSE`](LICENSE). These skills are community-built and are not Meta-maintained or Meta-verified. Read each skill, especially its `Auth`, `Operating Rules`, `Files`, and `Maturity` sections, before installation.
 
 ## Meta built-in connectors
 
@@ -57,9 +57,9 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [clickup](./clickup/SKILL.md) | List ClickUp workspaces and tasks, and create tasks. |
 | [cloudflare](./cloudflare/SKILL.md) | List your Cloudflare zones and read DNS records. Read-only. |
 | [cloudinary](./cloudinary/SKILL.md) | Manage media on Cloudinary through the Upload and Admin APIs: upload images and videos, list and inspect assets, update metadata and tags, delete assets, and check plan usage (credits, storage, bandwidth, transformations). |
-| [cohesivity](./cohesivity/SKILL.md) | provision on-the-fly backend infrastructure including Postgres, Redis, object storage, hosting, auth, AI APIs. No API keys or account to get started; the agent signs up on its own. |
 | [coda](./coda/SKILL.md) | List docs, read tables and rows, add rows. Your docs as a database. |
 | [cohere](./cohere/SKILL.md) | Cohere chat, embeddings, and reranking (Command models) via the Cohere API. Read-only inference. |
+| [cohesivity](./cohesivity/SKILL.md) | provision on-the-fly backend infrastructure including Postgres, Redis, object storage, hosting, auth, AI APIs. No API keys or account to get started; the agent signs up on its own. |
 | [datacircle](./datacircle/SKILL.md) | Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. |
 | [datawright](./datawright/SKILL.md) | Domain, website and SEO checks (DNS, SSL, WHOIS, broken links, Core Web Vitals, screenshots) as clean JSON, pay-per-result on Apify. |
 | [deepgram](./deepgram/SKILL.md) | Transcribe prerecorded audio files to text (with optional diarization, summaries, topics, sentiment) and synthesize speech with Deepgram |
@@ -94,9 +94,9 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [groq](./groq/SKILL.md) | Groq chat completions on the OpenAI-compatible API — fast open-model inference (gpt-oss, Llama, Qwen) plus model listing. Read-only inference. |
 | [gumroad](./gumroad/SKILL.md) | View your Gumroad products and sales. Read-only by design. |
 | [heygen](./heygen/SKILL.md) | HeyGen avatar and talking-head video: prompt-to-video agent, multi-scene avatar video, status polling, avatar and voice lists. |
-| [html-docs](./html-docs/SKILL.md) | Search, read, create, edit, and review collaborative HTML Docs documents. |
 | [home-assistant](./home-assistant/SKILL.md) | Read entity states and call services on your Home Assistant instance. Service calls are confirmed first. |
 | [homey](./homey/SKILL.md) | Read device state and write capability values on a Homey Pro (local) or Homey cloud account through the Homey Web API: lights and outlets, dimmers and color, thermostats, connected locks, blinds and curtains, plus listing Flows (automations). Use it when the user asks about or wants to change anything paired to their Homey. Writes drive real physical hardware, so they are confirmation-gated (see Operating Rules). |
+| [html-docs](./html-docs/SKILL.md) | Search, read, create, edit, and review collaborative HTML Docs documents. |
 | [hubitat](./hubitat/SKILL.md) | Read device states and invoke capability commands on a Hubitat Elevation hub through the official Maker API app: lights and dimmers, deadbolt locks, garage door controllers, thermostats, location modes, and the Hubitat Safety Monitor (HSM). Use it when the user asks about or wants to change anything paired to their Hubitat hub. Commands drive real physical hardware, so writes are confirmation-gated (see Operating Rules). |
 | [hubspot](./hubspot/SKILL.md) | List and search contacts, create contacts, and list deals in your HubSpot CRM. |
 | [huggingface](./huggingface/SKILL.md) | Verify your Hugging Face account and search the model hub. Read-only. |
@@ -115,6 +115,7 @@ Meta says many connector actions can be limited to read-only, important actions 
 | [looot](./looot/SKILL.md) | Search a catalog of 2,500+ data API endpoints (work emails, phones, company and people search, web pages, news), see the price, and run them from one prepaid balance. |
 | [loops](./loops/SKILL.md) | Manage email contacts, trigger loops, send transactional email. |
 | [luma](./luma/SKILL.md) | Luma Dream Machine video generation: text-to-video and image-to-video, status polling, cancel, image upload. |
+| [market-evidence-check](./market-evidence-check/SKILL.md) | Draft. Read-only checks of quote age and estimated costs for a hypothetical order using a public OKX order book. No trading or account access. |
 | [mastodon](./mastodon/SKILL.md) | Read and write Mastodon: verify the account, list own posts and followers, publish toots with native scheduling, upload media. |
 | [mem0](./mem0/SKILL.md) | Mem0 memory CLI: add memories from messages, semantic search, read or delete memories, poll async events. |
 | [mercury](./mercury/SKILL.md) | View Mercury bank accounts and transactions. Read-only by design. |
