@@ -29,6 +29,7 @@ This is an independent community collection. It is not affiliated with, endorsed
 - [Awesome Hermes Agent](https://github.com/Anil-matcha/awesome-hermes-agent) — agent workflows and creator-focused automation resources.
 - [MuseBot](https://github.com/yincongcyincong/MuseBot) — a separate open-source, multi-platform chatbot implementation.
 - [Muse API examples](https://github.com/useapi/muse-api) — a separate third-party REST API (useapi.net) that makes Meta Muse images and 10-second videos with sound from code, on your own Muse account; Node.js, Python and an agent skill. Not affiliated with Meta.
+- [muse-memory](https://github.com/ojungo69/muse-memory) — single-binary Rust companion and read-only stdio MCP server for Meta Muse native Markdown memories (`MEMORY.md`, `memory/bank/`, `memory/people/`, daily logs): multilingual hybrid search (dual SQLite FTS5 + local ONNX), 6-category `memory_doctor` health audit, freshness linting, and default-on secret redaction. MIT.
 
 ## Connector catalog
 
